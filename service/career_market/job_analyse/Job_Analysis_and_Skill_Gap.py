@@ -4,6 +4,8 @@
 # In[1]:
 
 
+import lib.transport
+import lib.session
 import sys
 import os
 import re
